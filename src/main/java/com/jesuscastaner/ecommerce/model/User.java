@@ -10,7 +10,9 @@ import java.util.Arrays;
 import java.util.Collection;
 import java.util.stream.Collectors;
 
-
+/**
+ * Entity class representing a user.
+ */
 @Entity
 @Table(name = "users")
 public class User implements UserDetails {
